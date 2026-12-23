@@ -58,7 +58,7 @@ This repository contains a collection of fully completed microservices built wit
 
 1. **Clone the repository**
    ```sh
-   git clone https://github.com/PramithaMJ/fully-completed-microservices.git
+   git clone https://github.com/simranfern/fully-completed-microservices.git
    cd fully-completed-microservices
    ```
 
